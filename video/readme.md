@@ -47,7 +47,57 @@ AI 正在成为我们生活中不可或缺的一部分，那为了让全天下�
 
 Google 搜【王二讲 Agent】也能看到我了。
 
-## 01、热点解读（预留 100 篇，已收录 25 篇）
+## 01、热点解读（预留 100 篇，已收录 30 篇）
+
+### HOT-030. GLM-5.4 的视觉能力在 ZCode 里怎么用？
+
+<p class="agent-new-question"><span>NEW</span> 新增题目</p>
+
+从设计稿、浏览器截图和 PDF 三个场景，看看 GLM-5.4 如何在 ZCode 中读取图像，以及它与 GLM-5.3 的区别。
+
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnLhWsvabJMP0FB56B68m2eh) · [查看图文解析](./glm-5-4.md)
+
+抖音视频：[观看本集视频](https://www.douyin.com/video/7711348161897336073)
+
+### HOT-029. Gemini 4 Neon 如何用动画讲清楚黎曼猜想？
+
+<p class="agent-new-question"><span>NEW</span> 新增题目</p>
+
+用 Gemini 4 Neon 制作的交互动画，从质数方阵看到泽塔函数的非平凡零点，理解临界线为什么关系到质数的分布。
+
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcn7C6x9IbTDt6AK51S6XBIOf) · [查看图文解析](./gemini-4-neon-riemann-hypothesis.md)
+
+抖音视频：[观看本集视频](https://www.douyin.com/video/7710966151303466274)
+
+### HOT-028. Claude 如何参与黎曼猜想的形式化证明？
+
+<p class="agent-new-question"><span>NEW</span> 新增题目</p>
+
+看 Levent Alpöge 如何与 Claude 协作，以及独立团队怎样用 Lean 内核复核提交的证明。
+
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnMb8T6OyT4c6nHBch2HVZye) · [查看图文解析](./claude-riemann-hypothesis.md)
+
+抖音视频：[观看本集视频](https://www.douyin.com/video/7710553065287421234)
+
+### HOT-027. Gemini 4 Neon 如何用 Orchestrator 调度模型？
+
+<p class="agent-new-question"><span>NEW</span> 新增题目</p>
+
+结合编程实测，了解 Gemini 4 Neon 的能力、Orchestrator 的模型调度方式及用量成本。
+
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnhiqbAzzeKslhvYJbZJYYJd) · [查看图文解析](./gemini-4-neon.md) · [B站视频](https://www.bilibili.com/video/BV1MEyLzHEkv/)
+
+抖音视频：[观看本集视频](https://www.douyin.com/video/7709852766541204776)
+
+### HOT-026. GPT-6.2 Astra 和 Sol 有哪些变化？
+
+<p class="agent-new-question"><span>NEW</span> 新增题目</p>
+
+从 Codex 中的实际任务看 Astra 与 Sol 的定位，以及修改历史消息对缓存和费用的影响。
+
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnlGAFH2OMh8hi3EjmINccnc) · [查看图文解析](./gpt-6-2-astra.md) · [B站视频](https://www.bilibili.com/video/BV13AyazqEpc/)
+
+抖音视频：[观看本集视频](https://www.douyin.com/video/7709474439645121842)
 
 ### HOT-025. Qwen4-Max 正式发布，有哪些新能力？
 
@@ -55,7 +105,7 @@ Google 搜【王二讲 Agent】也能看到我了。
 
 了解 Qwen4-Max 的模型架构、长任务能力、实际表现与价格。
 
-完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnS10XX5KHmjxia4rxR8Rk3c) · [查看图文解析](./qwen4-max.md)
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnS10XX5KHmjxia4rxR8Rk3c) · [查看图文解析](./qwen4-max.md) · [B站视频](https://www.bilibili.com/video/BV1hbyWz2Ehv/)
 
 抖音视频：[观看本集视频](https://www.douyin.com/video/7709015715747056930)
 
@@ -65,7 +115,7 @@ Google 搜【王二讲 Agent】也能看到我了。
 
 了解 DSH Go 的本地运行环境、远程模式和手机操作能力。
 
-完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcndI6A3ILtkdL17P7URcqaEU) · [查看图文解析](./dsh-go.md)
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcndI6A3ILtkdL17P7URcqaEU) · [查看图文解析](./dsh-go.md) · [B站视频](https://www.bilibili.com/video/BV1bmsS6DETT/)
 
 抖音视频：[观看本集视频](https://www.douyin.com/video/7707955151327317290)
 
@@ -75,7 +125,7 @@ Google 搜【王二讲 Agent】也能看到我了。
 
 了解 Fable 5.2 与 Mythos 5.2 的模型能力和实际应用。
 
-完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnL0OIOluYrXlNM2YiF4tjCb) · [查看图文解析](./claude-fable-5-2.md)
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnL0OIOluYrXlNM2YiF4tjCb) · [查看图文解析](./claude-fable-5-2.md) · [B站视频](https://www.bilibili.com/video/BV19TsG6pERy/)
 
 抖音视频：[观看本集视频](https://www.douyin.com/video/7706555517623176463)
 
@@ -85,7 +135,7 @@ Google 搜【王二讲 Agent】也能看到我了。
 
 了解 DeepSeek Harness 插件架构和四款插件的实际用途。
 
-完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnfUP1Dahr3lSyDMb8pn5zog) · [查看图文解析](./deepseek-harness-four-plugins.md)
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnfUP1Dahr3lSyDMb8pn5zog) · [查看图文解析](./deepseek-harness-four-plugins.md) · [B站视频](https://www.bilibili.com/video/BV1zuWv64E4E/)
 
 抖音视频：[观看本集视频](https://www.douyin.com/video/7706142531712470313)
 
@@ -95,7 +145,7 @@ Google 搜【王二讲 Agent】也能看到我了。
 
 结合 WorkBuddy 实测，了解混元 Hy4 正式版的多模态视觉、Computer Use 和实际应用。
 
-完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnW4JVa67AmNthp8i0x2OiDe) · [查看图文解析](./hunyuan-hy4.md)
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnW4JVa67AmNthp8i0x2OiDe) · [查看图文解析](./hunyuan-hy4.md) · [B站视频](https://www.bilibili.com/video/BV1Xb4v6WEaE/)
 
 抖音视频：[观看本集视频](https://www.douyin.com/video/7704303050290171179)
 
@@ -105,7 +155,7 @@ Google 搜【王二讲 Agent】也能看到我了。
 
 了解 LongCat-2.5 的国产算力训练、原生多模态和 DeepSeek Harness 接入。
 
-完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnZDEdxPk3t9DzP2h9Y3DRsd) · [查看图文解析](./longcat-2-5.md)
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnZDEdxPk3t9DzP2h9Y3DRsd) · [查看图文解析](./longcat-2-5.md) · [B站视频](https://www.bilibili.com/video/BV1oA4i6cEPa/)
 
 抖音视频：[观看本集视频](https://www.douyin.com/video/7703895292533329206)
 
@@ -115,7 +165,7 @@ Google 搜【王二讲 Agent】也能看到我了。
 
 结合 DeepSeek Harness，理解 Router 与 Worker 如何协作，以及异步任务和 Watchdog 如何支持多任务执行。
 
-完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcn8JJPExuHCPBc11QfNhsrRb) · [查看图文解析](./what-is-super-agent.md)
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcn8JJPExuHCPBc11QfNhsrRb) · [查看图文解析](./what-is-super-agent.md) · [B站视频](https://www.bilibili.com/video/BV1eT4i6tESD/)
 
 抖音视频：[观看本集视频](https://www.douyin.com/video/7703197849411996970)
 
@@ -125,7 +175,7 @@ Google 搜【王二讲 Agent】也能看到我了。
 
 从本地部署、区域识别、模型训练和 MCP 接入，了解 Xiaomi-OCR-0 的能力与使用方式。
 
-完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnqqYO96YgPHGfS9OUWfEmoe) · [查看图文解析](./xiaomi-ocr-0.md)
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnqqYO96YgPHGfS9OUWfEmoe) · [查看图文解析](./xiaomi-ocr-0.md) · [B站视频](https://www.bilibili.com/video/BV1Cm4v63EfR/)
 
 抖音视频：[观看本集视频](https://www.douyin.com/video/7702772455210896674)
 
@@ -135,7 +185,7 @@ Google 搜【王二讲 Agent】也能看到我了。
 
 结合 Codex 源码，拆解 V8 沙箱中的工具并发编排、原图上下文与跨窗口接力，以及推理档位和长期记忆整理。
 
-完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcn38OgFNR0NxU8hHlcvlvdle) · [查看图文解析](./gpt-6-1-terra.md)
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcn38OgFNR0NxU8hHlcvlvdle) · [查看图文解析](./gpt-6-1-terra.md) · [B站视频](https://www.bilibili.com/video/BV1Zc4P6GEQ1/)
 
 抖音视频：[观看本集视频](https://www.douyin.com/video/7701366090923904282)
 
@@ -145,7 +195,7 @@ Google 搜【王二讲 Agent】也能看到我了。
 
 拆解大规模联合强化学习、动态工具加载与保留式思考，以及模型定价和前缀缓存的工程用法。
 
-完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnnZfeMnKC9MGyxixim0xhef) · [阅读全文《Kimi K3.1 Pro》](./kimi-k3-1-pro.md)
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnnZfeMnKC9MGyxixim0xhef) · [阅读全文《Kimi K3.1 Pro》](./kimi-k3-1-pro.md) · [B站视频](https://www.bilibili.com/video/BV1eaxk6rEPU/)
 
 抖音视频：[观看本集视频](https://www.douyin.com/video/7700177876540230975)
 
@@ -155,7 +205,7 @@ Google 搜【王二讲 Agent】也能看到我了。
 
 从官方预告、Arena 匿名盲测和推理框架适配线索，梳理 Kimi K3.1 的发布前信息与开发者关注点。
 
-完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnDdvWNewjj3PinSkcEpFjPd) · [阅读全文《Kimi K3.1 预告》](./kimi-k3-1-preview.md)
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnDdvWNewjj3PinSkcEpFjPd) · [阅读全文《Kimi K3.1 预告》](./kimi-k3-1-preview.md) · [B站视频](https://www.bilibili.com/video/BV1Qqxk6MEjM/)
 
 抖音视频：[观看本集视频](https://www.douyin.com/video/7699856703231151410)
 
@@ -319,7 +369,7 @@ GPT-6 Astra 在 ARC-AGI-3 上拿到 99.9%，靠的是紧凑符号世界模型加
 
 结合 Codex 的 cua_repl，讲清 JavaScript 批量编排桌面操作、应用访问权限、敏感动作审批和截图中的提示词注入防护。
 
-完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnCZBIgE4fFSyi3ACb031Z8k) · [查看图文解析](./what-is-computer-use.md)
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnCZBIgE4fFSyi3ACb031Z8k) · [查看图文解析](./what-is-computer-use.md) · [B站视频](https://www.bilibili.com/video/BV1124A6QEpn/)
 
 抖音视频：[观看本集视频](https://www.douyin.com/video/7700961195594976575)
 
@@ -331,7 +381,7 @@ GPT-6 Astra 在 ARC-AGI-3 上拿到 99.9%，靠的是紧凑符号世界模型加
 
 结合 DeepSeek Harness 的实现，理解无障碍树快照、短引用编号、Browser Use 插件，以及 launch/attach 模式下的会话隔离与页面验收。
 
-完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnPkuevM7FPXB9gq3GpUVInv) · [阅读全文《Browser Use 原理》](./what-is-browser-use.md)
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnPkuevM7FPXB9gq3GpUVInv) · [阅读全文《Browser Use 原理》](./what-is-browser-use.md) · [B站视频](https://www.bilibili.com/video/BV1ek4F6ZEiP/)
 
 抖音视频：[观看本集视频](https://www.douyin.com/video/7700568507443842367)
 
@@ -341,7 +391,7 @@ GPT-6 Astra 在 ARC-AGI-3 上拿到 99.9%，靠的是紧凑符号世界模型加
 
 让模型把任务拆成一张清单，边做边更新状态。它解决两个问题。一是长任务里目标容易被越来越长的上下文稀释，Manus 在 2025 年 7 月的《Context Engineering for AI Agents》里提到，他们让 Agent 不断重写 todo.md，把目标复述到上下文的末尾，模型的注意力就不容易偏离。二是让人看得到进度，能在跑偏之前纠正。Claude Code 早期用 TodoWrite 一次覆写整张清单，现在默认换成了 TaskCreate、TaskUpdate、TaskList 这组工具，可以单独更新某一项的状态和依赖。Codex 用 update_plan，并在提示词里说明它只是进度清单，不代表进入 Plan 模式。Pi 则选择不内置，作者认为内置的 todo 会让模型困惑，建议直接写一个 TODO.md 文件。
 
-完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnZNJSpenZU3RiLUfUtkkfxh) · [查看图文解析](./agent-todo-list.md)
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnZNJSpenZU3RiLUfUtkkfxh) · [查看图文解析](./agent-todo-list.md) · [B站视频](https://www.bilibili.com/video/BV1Yexk6gE5d/)
 
 🟢 基础 | `→ Claude Code / Codex / PaiCLI`
 
@@ -821,7 +871,7 @@ Agent 本身不做工具选择，选择权在 LLM 手里。ToolRegistry 把所�
 
 结合 DeepSeek Harness，理解工具结果裁剪、磁盘回读、结构化摘要和最近对话保留。
 
-完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnHpkGO706ddPGpNYrxzuwEb) · [查看图文解析](./agent-memory-compaction-methods.md)
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnHpkGO706ddPGpNYrxzuwEb) · [查看图文解析](./agent-memory-compaction-methods.md) · [B站视频](https://www.bilibili.com/video/BV1fo4v6NESb/)
 
 抖音视频：[观看本集视频](https://www.douyin.com/video/7702426892510448931)
 
@@ -831,7 +881,7 @@ Agent 本身不做工具选择，选择权在 LLM 手里。ToolRegistry 把所�
 
 看似冲突，其实互补。压缩不在单次调用里改上下文，而是在两次 API 调用之间由 Harness 预处理消息列表。系统提示词和工具定义永远不动，压缩的对象是历史里的工具结果，替换点之后的缓存会失效，之前的仍然有效。所以压缩频次要权衡，最好在接近阈值时批量压，不要每轮都压。
 
-完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnGXHYb0pN8j5mQUCIvm0yhe) · [查看图文解析](./context-compaction-vs-kv-cache.md)
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnGXHYb0pN8j5mQUCIvm0yhe) · [查看图文解析](./context-compaction-vs-kv-cache.md) · [B站视频](https://www.bilibili.com/video/BV1cR4A67Eak/)
 
 抖音视频：[观看本集视频](https://www.douyin.com/video/7702055929176526090)
 
@@ -843,7 +893,7 @@ Agent 本身不做工具选择，选择权在 LLM 手里。ToolRegistry 把所�
 
 因为 Prompt Cache 只认 token 前缀。时间戳让每次请求从那个位置开始都不一样，之后的 KV 状态全部要重算，而系统提示词在最前面，等于几乎整段前缀都失效。书里的案例是首 token 延迟从 0.5 秒涨到 3 到 5 秒，月账单接近翻倍。三条铁律，系统提示词和工具定义定下来就不改，动态信息追加到末尾，使用标准 API 消息格式不要自己拼字符串。
 
-完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnNDD9a3qXCmLTvf5EJ1FSzg) · [查看图文解析](./why-not-timestamp-in-system-prompt.md)
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnNDD9a3qXCmLTvf5EJ1FSzg) · [查看图文解析](./why-not-timestamp-in-system-prompt.md) · [B站视频](https://www.bilibili.com/video/BV1iP4P6gERz/)
 
 抖音视频：[观看本集视频](https://www.douyin.com/video/7701937297377332480)
 
@@ -936,20 +986,20 @@ Prompt Engineering 只管写好一句提示词，上下文工程要让 LLM 在�
 
 ### 170. OpenAI 和 Anthropic 协议有什么区别？
 
-完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnZqCoF7oFNKTEgTfn69TgMf) · [查看图文解析](./openai-vs-anthropic-protocol.md)
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnZqCoF7oFNKTEgTfn69TgMf) · [查看图文解析](./openai-vs-anthropic-protocol.md) · [B站视频](https://www.bilibili.com/video/BV1ypsg6eE4v/)
 
 抖音视频：[观看本集视频](https://www.douyin.com/video/7707510476745231626)
 
 
 ### 168. 什么是 CoT（思维链）？
 
-完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnq2uBnNAUGN4jOeAvG2bhge) · [查看图文解析](./what-is-cot.md)
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnq2uBnNAUGN4jOeAvG2bhge) · [查看图文解析](./what-is-cot.md) · [B站视频](https://www.bilibili.com/video/BV1BisH6sEDR/)
 
 抖音视频：[观看本集视频](https://www.douyin.com/video/7707112014115540233)
 
 ### 166. DeepSeek API 中的Temperature、Top-P 有什么用？
 
-完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcn6qEuqGqsyQForQZlUqtRjc) · [查看图文解析](./deepseek-temperature-top-p.md)
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcn6qEuqGqsyQForQZlUqtRjc) · [查看图文解析](./deepseek-temperature-top-p.md) · [B站视频](https://www.bilibili.com/video/BV1hAWR6AE7L/)
 
 抖音视频：[观看本集视频](https://www.douyin.com/video/7705758773213744393)
 
@@ -959,7 +1009,7 @@ Prompt Engineering 只管写好一句提示词，上下文工程要让 LLM 在�
 
 🟡 进阶
 
-完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnB98dh94Bkq8L8aMAGOeNAh) · [查看图文解析](./what-is-tokenizer.md)
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnB98dh94Bkq8L8aMAGOeNAh) · [查看图文解析](./what-is-tokenizer.md) · [B站视频](https://www.bilibili.com/video/BV1ZVW26pEqK/)
 
 抖音视频：[观看本集视频](https://www.douyin.com/video/7705453048864328975)
 
@@ -969,7 +1019,7 @@ Prompt Engineering 只管写好一句提示词，上下文工程要让 LLM 在�
 
 🟡 进阶 | 字节、腾讯
 
-完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnSuBYl4eEbRkAP5gJbi5MOe) · [查看图文解析](./how-deepseek-supports-1m-context.md)
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnSuBYl4eEbRkAP5gJbi5MOe) · [查看图文解析](./how-deepseek-supports-1m-context.md) · [B站视频](https://www.bilibili.com/video/BV1sqWg6wEJd/)
 
 抖音视频：[观看本集视频](https://www.douyin.com/video/7705036086988393738)
 
@@ -978,7 +1028,7 @@ Encoder 负责理解输入（把文本编码成语义向量），Decoder 负责�
 
 🟢 基础 | 字节、腾讯
 
-完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnoDiUd3FFy4wFhSbt30udth) · [查看图文解析](./what-is-transformer.md)
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnoDiUd3FFy4wFhSbt30udth) · [查看图文解析](./what-is-transformer.md) · [B站视频](https://www.bilibili.com/video/BV1H9Wt6VEz5/)
 
 抖音视频：[观看本集视频](https://www.douyin.com/video/7704649100112710912)
 
@@ -987,7 +1037,7 @@ Encoder 负责理解输入（把文本编码成语义向量），Decoder 负责�
 
 🟢 基础
 
-完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnTj51lNo2142Y2tajJKiJZe) · [查看图文解析](./what-is-llm.md)
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnTj51lNo2142Y2tajJKiJZe) · [查看图文解析](./what-is-llm.md) · [B站视频](https://www.bilibili.com/video/BV19M4i6oEzn/)
 
 抖音视频：[观看本集视频](https://www.douyin.com/video/7703584792914267419)
 
@@ -1073,6 +1123,15 @@ MoE 把 Transformer 每层的前馈网络拆成 256 个路由专家和 1 个共�
 
 聚焦预训练、SFT、RLHF、DPO、LoRA、PEFT、量化、蒸馏、数据集与训练资源。
 
+### 319. 大模型是怎么训练出来的？预训练→SFT→RLHF 三阶段讲一下？
+预训练（在海量无标注文本上学语言能力）→ SFT（用人工标注的指令-回答对微调，学会“听话”）→ RLHF（用人类偏好反馈做价值观校准，学会“说人话”）。三阶段花费依次降低但重要性递增。
+
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnjRGDk7RCPBniKgklDvb0ye) · [查看图文解析](./how-llm-is-trained.md) · [B站视频](https://www.bilibili.com/video/BV1AaySz6E3H/)
+
+抖音视频：[观看本集视频](https://www.douyin.com/video/7710191572628852002)
+
+🟡 进阶 | 字节、腾讯
+
 ### 337. 什么是模型蒸馏（Knowledge Distillation）？它和模型量化有什么区别？
 比较黑盒、白盒和在轨蒸馏，区分蒸馏、量化和 SFT，并说明蒸馏授权和数据来源的边界。
 
@@ -1097,11 +1156,6 @@ B站视频：[观看本集视频](https://www.bilibili.com/video/BV1A8aZ6DERC/)
 抖音视频：[观看本集视频](https://www.douyin.com/video/7686739151072365839)
 
 🟢 基础 | `→ DeepSeek R1 / MiMo`
-
-### 319. 大模型是怎么训练出来的？预训练→SFT→RLHF 三阶段讲一下？
-预训练（在海量无标注文本上学语言能力）→ SFT（用人工标注的指令-回答对微调，学会“听话”）→ RLHF（用人类偏好反馈做价值观校准，学会“说人话”）。三阶段花费依次降低但重要性递增。
-
-🟡 进阶 | 字节、腾讯
 
 ### 320. 大模型微调有哪些方案？LoRA 的原理是什么？
 全量微调（改所有参数，贵）、LoRA（冻结原始权重，只训练低秩分解矩阵，参数量减少 99%+）、QLoRA（量化 + LoRA，更省显存）、Adapter（在层间插入小模块）、Prefix Tuning（只调前缀向量）。LoRA 是目前性价比最高的方案。
@@ -2172,7 +2226,7 @@ Agent 这一轮变化和以往不太一样。以前的技术迭代，学一门�
 
 Alan Kay 说过一句话，「预测未来最好的办法就是去创造它」。我觉得这话放在今天特别合适。与其等着被 Agent 浪潮推着走，不如自己先把原理搞透，把项目跑通，把面试里会被问到的每一个点都准备好。
 
-所以我们选择了最笨但最扎实的方式。302 道题，每道题录视频讲，每道题写图文解析，每道题映射到真实项目的真实代码。没有速成，没有捷径，就是一道一道地拆，一个知识点一个知识点地过。
+所以我们选择了最笨但最扎实的方式。307 道题，每道题录视频讲，每道题写图文解析，每道题映射到真实项目的真实代码。没有速成，没有捷径，就是一道一道地拆，一个知识点一个知识点地过。
 
 我始终相信一件事，技术的价值不在于它有多新，而在于你是否真正理解它、用过它、能把它讲清楚。这套题库要做的就是帮你到达这个状态。
 
