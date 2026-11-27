@@ -1162,143 +1162,6 @@ B站视频：[观看本集视频](https://www.bilibili.com/video/BV1A8aZ6DERC/)
 
 🟡 进阶 | 字节、阿里
 
-### 321. SFT 之后还有哪些 Post-Training？RLHF、DPO、GRPO 什么关系？
-SFT 让模型学会格式和基本能力，Post-Training 让模型学会“什么样的回答更好”。RLHF 用奖励模型 + PPO 训练，DPO 去掉奖励模型直接用偏好对训练，GRPO 去掉 Critic 网络用组内相对比较。进化路径是越来越简化训练流程。
-
-🔴 深入 | 作业帮、腾讯
-
-### 322. DPO 和 PPO 的区别是什么？
-PPO 需要先训一个奖励模型，再用奖励模型的分数做策略梯度优化，流程复杂。DPO 直接用偏好数据对（好回答 vs 坏回答）优化策略，把奖励模型隐式地融入到损失函数里，训练更简单稳定。
-
-🔴 深入 | 腾讯、三七互娱
-
-### 323. 大模型量化是什么？INT8/INT4/AWQ/GPTQ 怎么选？
-把模型参数从 FP16 压缩到 INT8/INT4，显存占用直接减半或减四分之三。GPTQ 是训后量化（快但精度损失稍大），AWQ（Activation-aware）考虑激活值分布做量化（精度更好），INT4 省显存最多但精度损失最大。实际选型看你的显卡显存和精度要求。
-
-🟡 进阶
-
-### 324. 微调中常用的优化器有哪些？
-🟡 中等 | `大模型 / AI / 微调 / 优化器` | → PaiAgent / PaiCLI 模型工程面试扩展
-
-### 325. 微调的过拟合风险如何通过正则化缓解？
-🔴 困难 | `大模型 / AI / 微调` | → PaiAgent / PaiCLI 模型工程面试扩展
-
-### 326. 在多模态微调（如图文生成）中，如何确保文本和图像数据的对齐质量？
-🔴 困难 | `大模型 / AI / 微调 / 多模` | → PaiAgent / PaiCLI 模型工程面试扩展
-
-### 327. 参数高效微调（PEFT）如何减少计算成本？
-🔴 困难 | `大模型 / AI / 微调` | → PaiAgent / PaiCLI 模型工程面试扩展
-
-### 328. 冻结层在微调中的作用是什么？
-🔴 困难 | `大模型 / AI / 微调` | → PaiAgent / PaiCLI 模型工程面试扩展
-
-### 329. 为什么需要混合精度训练？
-🔴 困难 | `大模型 / AI / 微调` | → PaiAgent / PaiCLI 模型工程面试扩展
-
-### 330. 模型输出重复和幻觉如何微调解决？
-🔴 困难 | `大模型 / AI / 微调` | → PaiAgent / PaiCLI 模型工程面试扩展
-
-### 331. 微调大模型需要什么样的硬件？7B 和 70B 模型分别需要多少显存？
-🟢 简单 | `大模型 / 微调 / 显存评估` | → PaiAgent / PaiCLI 模型工程面试扩展
-
-### 332. 2026 年主流的微调工具有哪些？Unsloth、Axolotl、TRL 各有什么特点？
-🟢 简单 | `大模型 / 微调工具 / Unsloth / Axolotl / TRL` | → PaiAgent / PaiCLI 模型工程面试扩展
-
-### 333. LoRA 的超参数应该怎么设置？有什么经验法则？
-🟢 简单 | `大模型 / LoRA / 超参数` | → PaiAgent / PaiCLI 模型工程面试扩展
-
-### 334. 对比 LoRA、QLoRA、DoRA 和全量微调，在不同场景下应该如何选择？
-🟢 简单 | `大模型 / LoRA / QLoRA / DoRA / 全量微调` | → PaiAgent / PaiCLI 模型工程面试扩展
-
-### 335. ORPO 是什么？它如何将指令微调和偏好对齐合二为一？
-🟢 简单 | `大模型 / ORPO / 偏好对齐` | → PaiAgent / PaiCLI 模型工程面试扩展
-
-### 336. 如何构建高质量的 SFT 微调数据集？数据质量和数量哪个更重要？
-🟢 简单 | `大模型 / SFT / 数据集构建` | → PaiAgent / PaiCLI 模型工程面试扩展
-
-### 338. 大模型的训练和推理分别是什么？它们在计算资源需求上有什么区别？
-🟢 简单 | `大模型 / 训练 / 推理 / 资源评估` | → PaiAgent / PaiCLI 模型工程面试扩展
-
-### 339. 什么是大模型的参数量？参数量和模型能力之间是什么关系？
-🟢 简单 | `大模型 / 参数量 / 模型能力` | → PaiAgent / PaiCLI 模型工程面试扩展
-
-### 340. Mid-training 是什么？
-
-<p class="agent-new-question"><span>NEW</span> 新增题目</p>
-
-Mid-training 沿用预训练的下一个词目标，把数据分布收窄到目标领域，混入通用保留数据控制遗忘，对整段文档的全部 token 算损失。它回答的是模型有没有完成任务所需的知识和基本能力，SFT 回答的是回答长什么样。判断方法是在留出任务上测 pass@1 和 pass@k，pass@k 仍接近 0 说明正确策略根本不在模型分布里，RL 和 SFT 都没东西可放大，先做 Mid-training。用少量问答 SFT 硬塞事实，只会记住问法。
-
-🔴 深入 | `→ PaiCLI`
-
-### 341. SFT 和 RL 的本质区别是什么？
-
-<p class="agent-new-question"><span>NEW</span> 新增题目</p>
-
-SFT 在数学上和预训练是同一个任务，都是预测下一个词，区别只有数据换成输入输出示范对，以及损失只算在回答部分。它最大化标注回答的概率，样本效率极高，擅长固化格式、风格、流程这类协议性知识，但示范不够多样时容易对表面模式过拟合。RL 最大化期望奖励，模型探索多条路径并提高高奖励路径的概率，能发现示范里没有的策略，代价是样本效率低几十到上百倍、训练不稳定。一句话，SFT 细致学习已有地图，RL 拿着奖励这枚指南针探索地图外的路线。
-
-🟡 进阶 | `→ PaiCLI`
-
-### 342. 怎么判断该做 Mid-training、SFT 还是 RL？
-
-<p class="agent-new-question"><span>NEW</span> 新增题目</p>
-
-先排除不需要改权重的方案，Prompt、工具、代码约束、上下文管理能解决就不训练，事实需要频繁更新优先 RAG。再在留出集上测能力支持，不只看 pass@1，还看 pass@k、部分进展率、格式解析率，并人工审计失败原因。pass@k 近零且失败集中在知识和基础能力，先 Mid-training；会做但不按要求做，用 SFT 立协议；已有非零成功率和可靠奖励、只是好策略概率低，才上 RL。全零 rollout 上直接加 PPO 或 GRPO 只会消耗采样预算。
-
-🔴 深入 | `→ PaiCLI`
-
-### 343. 结果奖励和过程奖励怎么选？
-
-<p class="agent-new-question"><span>NEW</span> 新增题目</p>
-
-结果奖励只在结束时判成败，最简单，探索自由度最大，但反馈稀疏，长轨迹难归因；「是否完成」的判定要交给模型写不了的隐藏测试，不能只看模型自己声称完成。过程奖励在中间步骤给反馈，缓解信用分配，但可能把模型限制在设计者预设的路径上，标注成本也高。工程上先用结果奖励建基线，再只为真正可验证的中间事件加过程信号。
-
-🔴 深入 | `→ PaiCLI`
-
-### 344. 什么是 RLVP？
-
-<p class="agent-new-question"><span>NEW</span> 新增题目</p>
-
-RLVP（Reinforcement Learning with Verified Penalty）的原则是奖励结果、惩罚路径。结果奖励只能说明事情有没有办成，说明不了是否按规定办成，Agent 可能靠改测试文件、跳过身份验证拿到表面成功。RLVP 对可机器判定的违规动作逐动作扣分，结果奖励始终保留，避免模型学会什么都不做。它只针对结果中性的路径约束，不能替代对交付完整性和早停行为的独立检查。
-
-🔴 深入 | `→ PaiCLI`
-
-### 345. 什么是在轨蒸馏（On-Policy Distillation）？
-
-<p class="agent-new-question"><span>NEW</span> 新增题目</p>
-
-区别在于谁生成学生要学习的状态前缀。SFT 的轨迹由人类或教师采样，监督密集但只覆盖教师会走到的状态，学生一旦犯了教师不会犯的错就进入陌生前缀。RL 在学生自己的状态上训练，但通常只有轨迹结束时一个成败信号。在轨蒸馏把两者组合，学生决定走到哪里，教师在学生已经走到的位置给出下一步的完整 token 分布，一条长度 T 的轨迹产生约 T 组逐 token 监督。数学任务上达到同等性能的训练步数约为纯 RL 的十分之一。没有更强的教师时可以用在轨自蒸馏，让同一个模型看到标准答案的版本当教师。
-
-🔴 深入 | `→ PaiCLI`
-
-### 346. 编辑文件经常失败，该改 Harness 还是后训练？
-
-<p class="agent-new-question"><span>NEW</span> 新增题目</p>
-
-先归因再决定。沿「文件字节、工具返回、Harness 序列化、模型上下文、模型输出、解析、工具匹配」这条链路逐层对比，工具或 Harness 改变了字节就归因给它们，改代码就行。只有模型收到的上下文和原始字符串完全一致，而模型输出是链路上首个出现差异的位置，才算模型的精确复制问题，才进后训练候选。书里用 LoRA SFT 把随机字符串的逐字节抄写准确率从 37.5% 提到 78.9%。
-
-🔴 深入 | `→ PaiCLI`
-
-### 347. Coding Agent 过早结束，怎么用后训练修？
-
-<p class="agent-new-question"><span>NEW</span> 新增题目</p>
-
-先用 Harness 兜底，模型宣称完成时在隔离工作区跑它看不到的验收测试。要训练的话，把首个错误定位在「准备宣称完成」这个决策边界，构造偏好对做 DPO，被拒绝的是过早结束，被选中的是先跑测试再下结论。评估时边界集和保留集缺一不可，保留集确认任务真完成时模型还敢收尾，否则会训成永远不敢结束的过度矫正。
-
-🔴 深入 | `→ PaiCLI`
-
-### 348. 微调时怎么缓解灾难性遗忘？
-
-<p class="agent-new-question"><span>NEW</span> 新增题目</p>
-
-优先 LoRA，原权重冻结，对基座已有能力的扰动更小，但不是免疫。数据上按小配比混入通用任务数据，Mid-training 也要混通用保留语料。评估上边界集和保留集缺一不可，训练后抽查通用能力，确认补丁没有破坏其他能力。只盯着目标任务的指标，会把过拟合当成进步。
-
-🟡 进阶 | `→ PaiCLI`
-
-### 349. 在多模态微调中，如何确保文本和图像数据的对齐质量？有哪些技术挑战？
-
-<p class="agent-duplicate-question"><span>REVIEW</span> 疑似重复 · 待确认：与同分类的「如何确保文本和图像数据的对齐质量？」内容重合</p>
-🟢 简单 | `大模型 / 多模态微调 / 数据对齐` | → PaiAgent / PaiCLI 模型工程面试扩展
-
 ## 06、Claude Code与Codex（17 题）
 
 聚焦 Claude Code、Codex 及其背后的代码理解、上下文管理、诊断、审查、回滚和自动修复能力。
@@ -1356,55 +1219,6 @@ Claude Code 的短期记忆是一个 Messages 数组，用户、模型和工具�
 完整答案：[阅读全文《Claude Code 短期记忆》](./claude-code-short-term-memory.md) · [B站视频](https://www.bilibili.com/video/BV1XrK16YEWe/) · [飞书版](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcn9L5KrN4sqBfskeMat3Bmsd)
 
 抖音视频：[观看本集视频](https://www.douyin.com/video/7664489707128016134)
-
-### 239. AI 辅助编程在实际工作中怎么提效的？
-这道题考的不是技术深度，而是真实使用经验。PaiCLI 在日常开发中能做到：自然语言描述需求 → 自动生成代码 → 编译检查 → 自动修复错误 → 提交 Git。关键不在于代码生成准确率有多高，而在于“生成→反馈→修正”的循环效率。
-
-🟡 进阶 | `→ PaiCLI 日常开发全流程` | 小红书、蚂蚁、影石
-
-### 240. 代码生成场景下 AST 分析有什么用？
-AST（抽象语法树）能让 Agent 理解代码的结构而不只是文本。PaiCLI 集成了 JavaParser 做 AST 分析，可以精确定位类、方法、字段的位置和关系，比正则匹配靠谱得多。生成代码时能确保插入位置正确、不破坏已有的代码结构。
-
-🟡 进阶 | `→ PaiCLI JavaParser AST 分析`
-
-### 241. LSP 诊断注入在 AI Coding 中解决什么问题？
-LSP（Language Server Protocol）能提供实时的编译错误、类型检查、未使用变量等诊断信息。PaiCLI 把 LSP 诊断信息注入到 Agent 的上下文里，让模型在生成和修改代码时能“看到”IDE 级别的错误提示，修复准确率大幅提升。
-
-🟡 进阶 | `→ PaiCLI LSP 诊断注入`
-
-### 242. 怎么保障 AI 改代码的安全性？Git 快照回滚怎么做？
-AI 改错代码是常有的事，关键是能快速恢复。PaiCLI 实现了 Git Side-History 机制，每次 AI 修改前自动创建快照，改坏了一键回滚到修改前的状态。类似游戏里的存档读档，心理负担一下子就没了。
-
-🟡 进阶 | `→ PaiCLI Git Side-History 快照回滚`
-
-### 243. 代码库的向量化和语义搜索怎么做？
-把代码文件按函数/类切块，生成向量存入数据库，搜索时用自然语言描述找到语义最匹配的代码片段。PaiCLI 用 SQLite 做代码向量的持久化存储，还构建了代码关系图谱，能理解函数之间的调用关系。
-
-🟡 进阶 | `→ PaiCLI SQLite 向量存储 + 代码关系图谱`
-
-### 244. AI 代码审查和人工代码审查有什么互补关系？
-AI 审查擅长的是：风格一致性检查、常见 bug 模式识别、安全漏洞扫描、代码复杂度评估。人工审查擅长的是：业务逻辑正确性、架构合理性、可维护性判断。最佳实践是 AI 先过一轮自动审查，人工只关注 AI 标记出来的问题和业务逻辑。
-
-🟡 进阶
-
-### 245. 多文件编辑时上下文怎么管理？
-AI 改一个功能可能涉及 5-10 个文件，全部塞进上下文 token 就炸了。PaiCLI 的做法是：先用 Glob/Grep 精准定位相关文件和代码段，只把必要的片段加入上下文，改完一个文件就释放那部分上下文。代码关系图谱在这里也能帮忙，自动找出“改了 A 文件，B、C 文件也需要同步改”。
-
-🟡 进阶 | `→ PaiCLI Glob/Grep + 代码关系图谱`
-
-### 246. CLI 形态的 AI Agent 和 IDE 插件形态有什么优劣？
-CLI 形态（PaiCLI、Claude Code）：不依赖特定 IDE，跨平台通用，适合全栈开发和 DevOps 场景，但缺少 GUI 交互。IDE 插件形态（GitHub Copilot、通义灵码）：和编辑器深度集成，补全体验好，但绑定特定 IDE。PaiCLI 选 CLI 是因为 Java 开发者用的 IDE 太分散了，IntelliJ、Eclipse、VS Code 都有人用。
-
-🟡 进阶 | `→ PaiCLI CLI 形态设计考量`
-
-### 247. 什么是 Agentic Engineering？它和 Vibe Coding 有什么区别？
-🟢 简单 | `AI Coding / Agentic Engineering / Vibe Coding` | → PaiCLI / PaiAgent
-
-### 248. 什么是深度思考（Deep Thinking）和自适应思考（Adaptive Thinking）？它们在 AI 编程中有什么应用？
-🟢 简单 | `AI Coding / Deep Thinking / Adaptive Thinking` | → PaiCLI / PaiAgent
-
-### 249. 什么是 Background Agent（后台 Agent）？它改变了 AI 编程的什么工作方式？
-🟢 简单 | `AI Coding / Background Agent / 异步任务` | → PaiCLI / PaiAgent
 
 ## 07、DeepSeek专题（5 题）
 
@@ -1480,57 +1294,11 @@ B站视频：[观看本集视频](https://www.bilibili.com/video/BV1uopu6vEPg/)
 
 抖音视频：[观看本集视频](https://www.douyin.com/video/7660769784925097231)
 
-### 256. 系统提示词是流程驱动好还是规则堆砌好？
-
-<p class="agent-new-question"><span>NEW</span> 新增题目</p>
-
-流程驱动。给模型上百条零散规则，多条同时适用时不知道选哪条，未覆盖的情况不知道怎么办。流程驱动的提示词像一份新员工 SOP，模型任何时刻都知道自己在哪个阶段、当前目标是什么、完成后去哪一步，遇到异常按所处阶段处理，而不是遍历所有规则找匹配。书里的消融实验里，信息组织混乱导致成功率下降 30% 以上。检验标准一句话，聪明的新员工读完不知道该怎么做，Agent 也一样不知道。
-
-🟡 进阶 | `→ PaiCLI`
-
-### 257. 系统提示词怎么防止越写越乱？
-
-<p class="agent-new-question"><span>NEW</span> 新增题目</p>
-
-把按场景才用到的规则拆成 Skill 按需加载，不全塞进系统提示词。每条规则写明作用域、动作、例外和验证方式，不写「更自然一点」这种没法验证的话。保留带正反例的评估集，每次改动跑回归。定期做垃圾回收，删掉已经被模型内化或者过时的条目。系统提示词纳入版本控制，改动带来源和理由。
-
-🟡 进阶 | `→ PaiCLI`
-
-### 258. 提示词中的分隔符有什么作用？如何使用？
-🟢 简单 | `Prompt / 分隔符` | → PaiCLI / PaiAgent
-
 ### 259. 什么是系统提示词 System Prompt？它和用户提示词有什么区别？
 🟢 简单 | `Prompt / System Prompt` | → PaiCLI / PaiAgent
 
-### 260. 什么是 Few-shot Learning？Zero-shot、One-shot、Few-shot 有什么区别？
-🟡 中等 | `Prompt / Few-shot Learning` | → PaiCLI / PaiAgent
-
-### 261. 如何选择和设计 Few-shot 示例以提升效果？
-🟡 中等 | `Prompt / Few-shot 示例设计` | → PaiCLI / PaiAgent
-
-### 262. 什么是自洽性？如何应用？
-🟡 中等 | `Prompt / 自洽性` | → PaiCLI / PaiAgent
-
-### 263. 什么是负面提示词？在什么场景下使用？
-🟡 中等 | `Prompt / 负面提示词` | → PaiCLI / PaiAgent
-
-### 264. 什么是提示词链接？如何实现？
-🟡 中等 | `Prompt / 提示词链接` | → PaiCLI / PaiAgent
-
-### 265. 如何为不同领域设计专用提示词？比如编程、创作、数据分析
-🟡 中等 | `Prompt / 领域专用提示词` | → PaiCLI / PaiAgent
-
-### 266. 如何系统地评估和优化提示词的效果？
-🔴 困难 | `Prompt / 效果评估` | → PaiCLI / PaiAgent
-
-### 267. 提示词注入攻击是什么？如何防范？
+### 267. 提示词注入攻击如何防范？
 🔴 困难 | `Prompt / 安全防护` | → PaiCLI / PaiAgent
-
-### 268. 在实际项目中如何进行提示词的 AB 测试和迭代？
-🔴 困难 | `Prompt / A/B 测试` | → PaiCLI / PaiAgent
-
-### 269. 什么是思维树 Tree of Thoughts？它相比 CoT 有什么优势？
-🔴 困难 | `Prompt / 思维树` | → PaiCLI / PaiAgent
 
 ## 09、Harness 与 Skills（42 题）
 
