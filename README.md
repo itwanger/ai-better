@@ -5,7 +5,7 @@
 </p>
 
 <!-- AUTO-GENERATED:TITLE:START -->
-<h1 align="center">王二讲Agent：AI Agent 面试题 307 道（Agent八股+视频讲解）</h1>
+<h1 align="center">王二讲Agent：AI Agent 面试题 261 道（Agent八股+视频讲解）</h1>
 <!-- AUTO-GENERATED:TITLE:END -->
 
 <p align="center">
@@ -53,20 +53,20 @@ AI 正在成为我们生活中不可或缺的一部分，那为了让全天下�
 <!-- AUTO-GENERATED:STATS:START -->
 | 分类 | 题数 | 图文详解 | 视频讲解 |
 | --- | ---: | ---: | ---: |
-| 01 热点解读 | 30 | 30 | 28 |
+| 01 热点解读 | 35 | 35 | 33 |
 | 02 Agent 基础 | 38 | 38 | 38 |
 | 03 上下文与记忆 | 12 | 12 | 12 |
 | 04 LLM 基础与 API | 16 | 16 | 14 |
-| 05 模型训练与微调 | 32 | 3 | 3 |
-| 06 Claude Code与Codex | 17 | 6 | 6 |
+| 05 模型训练与微调 | 4 | 4 | 4 |
+| 06 Claude Code与Codex | 6 | 6 | 6 |
 | 07 DeepSeek专题 | 5 | 5 | 5 |
-| 08 Prompt 工程 | 16 | 2 | 2 |
+| 08 Prompt 工程 | 4 | 3 | 3 |
 | 09 Harness 与 Skills | 42 | 4 | 4 |
 | 10 MCP 与工具调用 | 26 | 0 | 0 |
 | 11 RAG知识库 | 43 | 2 | 1 |
 | 12 LangChain 与 Spring AI | 21 | 0 | 0 |
 | 13 Agent 产品演进 | 9 | 1 | 1 |
-| **合计** | **307** | **119** | **114** |
+| **合计** | **261** | **126** | **121** |
 <!-- AUTO-GENERATED:STATS:END -->
 
 难度分三级：🟢 基础、🟡 进阶、🔴 深入。推荐到 [javabetter.cn/ai/video](https://javabetter.cn/ai/video/) 在线阅读，有侧边栏目录、站内搜索和内嵌视频，体验比直接看 Markdown 好。想在手机上收藏，可以用同步更新的[飞书知识库](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb)。
@@ -77,11 +77,16 @@ AI 正在成为我们生活中不可或缺的一部分，那为了让全天下�
 
 <!-- AUTO-GENERATED:CATALOG:START -->
 <details>
-<summary><b>01 热点解读</b>（30 题，图文详解 30 篇）</summary>
+<summary><b>01 热点解读</b>（35 题，图文详解 35 篇）</summary>
 
-- HOT-030\. [GLM-5.4 的视觉能力在 ZCode 里怎么用？](./video/glm-5-4.md) · [抖音](https://www.douyin.com/video/7711348161897336073)
-- HOT-029\. [Gemini 4 Neon 如何用动画讲清楚黎曼猜想？](./video/gemini-4-neon-riemann-hypothesis.md) · [抖音](https://www.douyin.com/video/7710966151303466274)
-- HOT-028\. [Claude 如何参与黎曼猜想的形式化证明？](./video/claude-riemann-hypothesis.md) · [抖音](https://www.douyin.com/video/7710553065287421234)
+- HOT-035\. [Grok Build 的桌面端和终端版如何协作？](./video/grok-build.md) · [抖音](https://www.douyin.com/video/7714647613995355446)
+- HOT-034\. [Modern Web Guidance 如何帮 Gemini 改进前端？](./video/modern-web-guidance-gemini-skill.md) · [抖音](https://www.douyin.com/video/7714264591307459883)
+- HOT-033\. [Reveric 怎样把小说改编成短剧？](./video/reveric.md) · [抖音](https://www.douyin.com/video/7713934972385627435)
+- HOT-032\. [FreeVideo 如何用 8 GB 显存运行 MiniMax H3？](./video/freevideo.md) · [抖音](https://www.douyin.com/video/7712789262055296299)
+- HOT-031\. [magpie 如何为多个 Agent 管理模型路由？](./video/magpie.md) · [抖音](https://www.douyin.com/video/7712047424080006426) · [B站](https://www.bilibili.com/video/BV1HL1ezFEq7/)
+- HOT-030\. [GLM-5.4 的视觉能力在 ZCode 里怎么用？](./video/glm-5-4.md) · [抖音](https://www.douyin.com/video/7711348161897336073) · [B站](https://www.bilibili.com/video/BV1zP1xzvEXB/)
+- HOT-029\. [Gemini 4 Neon 如何用动画讲清楚黎曼猜想？](./video/gemini-4-neon-riemann-hypothesis.md) · [抖音](https://www.douyin.com/video/7710966151303466274) · [B站](https://www.bilibili.com/video/BV1Hk1jzmEnR/)
+- HOT-028\. [Claude 如何参与黎曼猜想的形式化证明？](./video/claude-riemann-hypothesis.md) · [抖音](https://www.douyin.com/video/7710553065287421234) · [B站](https://www.bilibili.com/video/BV11SyzzEE49/)
 - HOT-027\. [Gemini 4 Neon 如何用 Orchestrator 调度模型？](./video/gemini-4-neon.md) · [抖音](https://www.douyin.com/video/7709852766541204776) · [B站](https://www.bilibili.com/video/BV1MEyLzHEkv/)
 - HOT-026\. [GPT-6.2 Astra 和 Sol 有哪些变化？](./video/gpt-6-2-astra.md) · [抖音](https://www.douyin.com/video/7709474439645121842) · [B站](https://www.bilibili.com/video/BV13AyazqEpc/)
 - HOT-025\. [Qwen4-Max 正式发布，有哪些新能力？](./video/qwen4-max.md) · [抖音](https://www.douyin.com/video/7709015715747056930) · [B站](https://www.bilibili.com/video/BV1hbyWz2Ehv/)
@@ -197,45 +202,17 @@ AI 正在成为我们生活中不可或缺的一部分，那为了让全天下�
 </details>
 
 <details>
-<summary><b>05 模型训练与微调</b>（32 题，图文详解 3 篇）</summary>
+<summary><b>05 模型训练与微调</b>（4 题，图文详解 4 篇）</summary>
 
+- 🟡 320\. [大模型微调有哪些方案？LoRA 的原理是什么？](./video/llm-fine-tuning-methods.md) · [抖音](https://www.douyin.com/video/7711660010148875583) · [B站](https://www.bilibili.com/video/BV1Hy1Dz5Ebu/)
 - 🟡 319\. [大模型是怎么训练出来的？预训练→SFT→RLHF 三阶段讲一下？](./video/how-llm-is-trained.md) · [抖音](https://www.douyin.com/video/7710191572628852002) · [B站](https://www.bilibili.com/video/BV1AaySz6E3H/)
 - 🟢 337\. [什么是模型蒸馏（Knowledge Distillation）？它和模型量化有什么区别？](https://javabetter.cn/ai/video/what-is-model-distillation.html) · [抖音](https://www.douyin.com/video/7697583864511761698) · [B站](https://www.bilibili.com/video/BV1bdxj6FEe8/)
 - 🟢 318\. [大模型预训练完了，为什么还要做强化学习？](https://javabetter.cn/ai/video/what-is-reinforcement-learning.html) · [抖音](https://www.douyin.com/video/7686739151072365839) · [B站](https://www.bilibili.com/video/BV1A8aZ6DERC/)
-- 🟡 320\. 大模型微调有哪些方案？LoRA 的原理是什么？
-- 🔴 321\. SFT 之后还有哪些 Post-Training？RLHF、DPO、GRPO 什么关系？
-- 🔴 322\. DPO 和 PPO 的区别是什么？
-- 🟡 323\. 大模型量化是什么？INT8/INT4/AWQ/GPTQ 怎么选？
-- 🟡 324\. 微调中常用的优化器有哪些？
-- 🔴 325\. 微调的过拟合风险如何通过正则化缓解？
-- 🔴 326\. 在多模态微调（如图文生成）中，如何确保文本和图像数据的对齐质量？
-- 🔴 327\. 参数高效微调（PEFT）如何减少计算成本？
-- 🔴 328\. 冻结层在微调中的作用是什么？
-- 🔴 329\. 为什么需要混合精度训练？
-- 🔴 330\. 模型输出重复和幻觉如何微调解决？
-- 🟢 331\. 微调大模型需要什么样的硬件？7B 和 70B 模型分别需要多少显存？
-- 🟢 332\. 2026 年主流的微调工具有哪些？Unsloth、Axolotl、TRL 各有什么特点？
-- 🟢 333\. LoRA 的超参数应该怎么设置？有什么经验法则？
-- 🟢 334\. 对比 LoRA、QLoRA、DoRA 和全量微调，在不同场景下应该如何选择？
-- 🟢 335\. ORPO 是什么？它如何将指令微调和偏好对齐合二为一？
-- 🟢 336\. 如何构建高质量的 SFT 微调数据集？数据质量和数量哪个更重要？
-- 🟢 338\. 大模型的训练和推理分别是什么？它们在计算资源需求上有什么区别？
-- 🟢 339\. 什么是大模型的参数量？参数量和模型能力之间是什么关系？
-- 🔴 340\. Mid-training 是什么？
-- 🟡 341\. SFT 和 RL 的本质区别是什么？
-- 🔴 342\. 怎么判断该做 Mid-training、SFT 还是 RL？
-- 🔴 343\. 结果奖励和过程奖励怎么选？
-- 🔴 344\. 什么是 RLVP？
-- 🔴 345\. 什么是在轨蒸馏（On-Policy Distillation）？
-- 🔴 346\. 编辑文件经常失败，该改 Harness 还是后训练？
-- 🔴 347\. Coding Agent 过早结束，怎么用后训练修？
-- 🟡 348\. 微调时怎么缓解灾难性遗忘？
-- 🟢 349\. 在多模态微调中，如何确保文本和图像数据的对齐质量？有哪些技术挑战？
 
 </details>
 
 <details>
-<summary><b>06 Claude Code与Codex</b>（17 题，图文详解 6 篇）</summary>
+<summary><b>06 Claude Code与Codex</b>（6 题，图文详解 6 篇）</summary>
 
 - 238\. [Codex 的长期记忆是怎么实现的？](https://javabetter.cn/ai/video/codex-long-term-memory.html) · [抖音](https://www.douyin.com/video/7678302786009746734) · [B站](https://www.bilibili.com/video/BV1A34U65ED6/)
 - 235\. [Claude Code 如何检索长期记忆？](https://javabetter.cn/ai/video/claude-code-memory-retrieval.html) · [抖音](https://www.douyin.com/video/7673366479827504384) · [B站](https://www.bilibili.com/video/BV1C8gH6tE5B/)
@@ -243,17 +220,6 @@ AI 正在成为我们生活中不可或缺的一部分，那为了让全天下�
 - 234\. [Claude Code 的长期记忆是怎么实现的？](https://javabetter.cn/ai/video/claude-code-long-term-memory.html) · [抖音](https://www.douyin.com/video/7668673990940003625) · [B站](https://www.bilibili.com/video/BV18wGN68E3Q/)
 - 237\. [Codex 的短期记忆是怎么实现的？](https://javabetter.cn/ai/video/codex-short-term-memory.html) · [抖音](https://www.douyin.com/video/7665302340374629675) · [B站](https://www.bilibili.com/video/BV1QnKY6bELM/)
 - 233\. [Claude Code 的短期记忆是怎么实现的？](https://javabetter.cn/ai/video/claude-code-short-term-memory.html) · [抖音](https://www.douyin.com/video/7664489707128016134) · [B站](https://www.bilibili.com/video/BV1XrK16YEWe/)
-- 🟡 239\. AI 辅助编程在实际工作中怎么提效的？
-- 🟡 240\. 代码生成场景下 AST 分析有什么用？
-- 🟡 241\. LSP 诊断注入在 AI Coding 中解决什么问题？
-- 🟡 242\. 怎么保障 AI 改代码的安全性？Git 快照回滚怎么做？
-- 🟡 243\. 代码库的向量化和语义搜索怎么做？
-- 🟡 244\. AI 代码审查和人工代码审查有什么互补关系？
-- 🟡 245\. 多文件编辑时上下文怎么管理？
-- 🟡 246\. CLI 形态的 AI Agent 和 IDE 插件形态有什么优劣？
-- 🟢 247\. 什么是 Agentic Engineering？它和 Vibe Coding 有什么区别？
-- 🟢 248\. 什么是深度思考（Deep Thinking）和自适应思考（Adaptive Thinking）？它们在 AI 编程中有什么应用？
-- 🟢 249\. 什么是 Background Agent（后台 Agent）？它改变了 AI 编程的什么工作方式？
 
 </details>
 
@@ -269,24 +235,12 @@ AI 正在成为我们生活中不可或缺的一部分，那为了让全天下�
 </details>
 
 <details>
-<summary><b>08 Prompt 工程</b>（16 题，图文详解 2 篇）</summary>
+<summary><b>08 Prompt 工程</b>（4 题，图文详解 3 篇）</summary>
 
+- 🔴 267\. [提示词注入攻击如何防范？](./video/prompt-injection-defense.md) · [抖音](https://www.douyin.com/video/7712474537178221859) · [B站](https://www.bilibili.com/video/BV1uZkvzzEGJ/)
 - 🟡 270\. [如何写好 Prompt？分享下 Prompt 工程的实践经验？](https://javabetter.cn/ai/video/nine-prompting-techniques-for-better-llm.html) · [抖音](https://www.douyin.com/video/7692668076902468879) · [B站](https://www.bilibili.com/video/BV1uopu6vEPg/)
 - 255\. [什么是提示词工程（Prompt Engineering）？](https://javabetter.cn/ai/video/what-is-prompt-engineering.html) · [抖音](https://www.douyin.com/video/7660769784925097231) · [B站](https://www.bilibili.com/video/BV1zhNE6aEGH/)
-- 🟡 256\. 系统提示词是流程驱动好还是规则堆砌好？
-- 🟡 257\. 系统提示词怎么防止越写越乱？
-- 🟢 258\. 提示词中的分隔符有什么作用？如何使用？
 - 🟢 259\. 什么是系统提示词 System Prompt？它和用户提示词有什么区别？
-- 🟡 260\. 什么是 Few-shot Learning？Zero-shot、One-shot、Few-shot 有什么区别？
-- 🟡 261\. 如何选择和设计 Few-shot 示例以提升效果？
-- 🟡 262\. 什么是自洽性？如何应用？
-- 🟡 263\. 什么是负面提示词？在什么场景下使用？
-- 🟡 264\. 什么是提示词链接？如何实现？
-- 🟡 265\. 如何为不同领域设计专用提示词？比如编程、创作、数据分析
-- 🔴 266\. 如何系统地评估和优化提示词的效果？
-- 🔴 267\. 提示词注入攻击是什么？如何防范？
-- 🔴 268\. 在实际项目中如何进行提示词的 AB 测试和迭代？
-- 🔴 269\. 什么是思维树 Tree of Thoughts？它相比 CoT 有什么优势？
 
 </details>
 

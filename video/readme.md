@@ -47,7 +47,57 @@ AI 正在成为我们生活中不可或缺的一部分，那为了让全天下�
 
 Google 搜【王二讲 Agent】也能看到我了。
 
-## 01、热点解读（预留 100 篇，已收录 30 篇）
+## 01、热点解读（预留 100 篇，已收录 35 篇）
+
+### HOT-035. Grok Build 的桌面端和终端版如何协作？
+
+<p class="agent-new-question"><span>NEW</span> 新增题目</p>
+
+从桌面编辑器到终端里的多 Agent 协作，了解 Grok Build 的工作方式与迁移入口。
+
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnM5v0lUXvongYG0YkylNZBg) · [查看图文解析](./grok-build.md)
+
+抖音视频：[观看本集视频](https://www.douyin.com/video/7714647613995355446)
+
+### HOT-034. Modern Web Guidance 如何帮 Gemini 改进前端？
+
+<p class="agent-new-question"><span>NEW</span> 新增题目</p>
+
+对照同一条 Prompt 生成的页面，看看这套 Skill 如何影响布局、交互和浏览器兼容性。
+
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcn4uOq0npn9uze8n7Fun90xe) · [查看图文解析](./modern-web-guidance-gemini-skill.md)
+
+抖音视频：[观看本集视频](https://www.douyin.com/video/7714264591307459883)
+
+### HOT-033. Reveric 怎样把小说改编成短剧？
+
+<p class="agent-new-question"><span>NEW</span> 新增题目</p>
+
+从角色设定、剧本和分镜一路看到剪辑，了解 Reveric 如何在创作过程中复用已有设定。
+
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnNLaaTau9Np0jQZehKq8iIb) · [查看图文解析](./reveric.md)
+
+抖音视频：[观看本集视频](https://www.douyin.com/video/7713934972385627435)
+
+### HOT-032. FreeVideo 如何用 8 GB 显存运行 MiniMax H3？
+
+<p class="agent-new-question"><span>NEW</span> 新增题目</p>
+
+了解 FreeVideo 如何分配显存和内存，以及 Claude、Codex 如何调用本地视频引擎。
+
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnEvKIgXMPAsUHAawIwWo3Ec) · [查看图文解析](./freevideo.md)
+
+抖音视频：[观看本集视频](https://www.douyin.com/video/7712789262055296299)
+
+### HOT-031. magpie 如何为多个 Agent 管理模型路由？
+
+<p class="agent-new-question"><span>NEW</span> 新增题目</p>
+
+了解本地网关如何接入 Agent，以及切换账号时如何处理 Prompt 缓存和路由。
+
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnVoN3qtRgOVswZ0gsda0Dee) · [查看图文解析](./magpie.md) · [B站视频](https://www.bilibili.com/video/BV1HL1ezFEq7/)
+
+抖音视频：[观看本集视频](https://www.douyin.com/video/7712047424080006426)
 
 ### HOT-030. GLM-5.4 的视觉能力在 ZCode 里怎么用？
 
@@ -55,7 +105,7 @@ Google 搜【王二讲 Agent】也能看到我了。
 
 从设计稿、浏览器截图和 PDF 三个场景，看看 GLM-5.4 如何在 ZCode 中读取图像，以及它与 GLM-5.3 的区别。
 
-完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnLhWsvabJMP0FB56B68m2eh) · [查看图文解析](./glm-5-4.md)
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnLhWsvabJMP0FB56B68m2eh) · [查看图文解析](./glm-5-4.md) · [B站视频](https://www.bilibili.com/video/BV1zP1xzvEXB/)
 
 抖音视频：[观看本集视频](https://www.douyin.com/video/7711348161897336073)
 
@@ -65,7 +115,7 @@ Google 搜【王二讲 Agent】也能看到我了。
 
 用 Gemini 4 Neon 制作的交互动画，从质数方阵看到泽塔函数的非平凡零点，理解临界线为什么关系到质数的分布。
 
-完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcn7C6x9IbTDt6AK51S6XBIOf) · [查看图文解析](./gemini-4-neon-riemann-hypothesis.md)
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcn7C6x9IbTDt6AK51S6XBIOf) · [查看图文解析](./gemini-4-neon-riemann-hypothesis.md) · [B站视频](https://www.bilibili.com/video/BV1Hk1jzmEnR/)
 
 抖音视频：[观看本集视频](https://www.douyin.com/video/7710966151303466274)
 
@@ -75,7 +125,7 @@ Google 搜【王二讲 Agent】也能看到我了。
 
 看 Levent Alpöge 如何与 Claude 协作，以及独立团队怎样用 Lean 内核复核提交的证明。
 
-完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnMb8T6OyT4c6nHBch2HVZye) · [查看图文解析](./claude-riemann-hypothesis.md)
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnMb8T6OyT4c6nHBch2HVZye) · [查看图文解析](./claude-riemann-hypothesis.md) · [B站视频](https://www.bilibili.com/video/BV11SyzzEE49/)
 
 抖音视频：[观看本集视频](https://www.douyin.com/video/7710553065287421234)
 
@@ -1119,9 +1169,19 @@ MoE 把 Transformer 每层的前馈网络拆成 256 个路由专家和 1 个共�
 
 完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnd4Y1d4ALBcMZ1S5Ot7hntb) · [查看图文解析](./what-is-semantic-caching.md)
 
-## 05、模型训练与微调（32 题）
+## 05、模型训练与微调（4 题）
 
 聚焦预训练、SFT、RLHF、DPO、LoRA、PEFT、量化、蒸馏、数据集与训练资源。
+
+### 320. 大模型微调有哪些方案？LoRA 的原理是什么？
+
+比较全量微调、LoRA 和 QLoRA，说明可训练参数与显存开销的区别。
+
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnvVfqOciDWzliqkNjvl9Zwb) · [查看图文解析](./llm-fine-tuning-methods.md) · [B站视频](https://www.bilibili.com/video/BV1Hy1Dz5Ebu/)
+
+抖音视频：[观看本集视频](https://www.douyin.com/video/7711660010148875583)
+
+🟡 进阶 | 字节、阿里
 
 ### 319. 大模型是怎么训练出来的？预训练→SFT→RLHF 三阶段讲一下？
 预训练（在海量无标注文本上学语言能力）→ SFT（用人工标注的指令-回答对微调，学会“听话”）→ RLHF（用人类偏好反馈做价值观校准，学会“说人话”）。三阶段花费依次降低但重要性递增。
@@ -1157,12 +1217,7 @@ B站视频：[观看本集视频](https://www.bilibili.com/video/BV1A8aZ6DERC/)
 
 🟢 基础 | `→ DeepSeek R1 / MiMo`
 
-### 320. 大模型微调有哪些方案？LoRA 的原理是什么？
-全量微调（改所有参数，贵）、LoRA（冻结原始权重，只训练低秩分解矩阵，参数量减少 99%+）、QLoRA（量化 + LoRA，更省显存）、Adapter（在层间插入小模块）、Prefix Tuning（只调前缀向量）。LoRA 是目前性价比最高的方案。
-
-🟡 进阶 | 字节、阿里
-
-## 06、Claude Code与Codex（17 题）
+## 06、Claude Code与Codex（6 题）
 
 聚焦 Claude Code、Codex 及其背后的代码理解、上下文管理、诊断、审查、回滚和自动修复能力。
 
@@ -1269,9 +1324,19 @@ DeepSeek V4 Flash 正式版只有 13B 激活参数，V4 Pro 有 49B，架构没�
 
 抖音视频：[观看本集视频](https://www.douyin.com/video/7670027713771621658)
 
-## 08、Prompt 工程（16 题）
+## 08、Prompt 工程（4 题）
 
 聚焦系统提示词、Few-shot、自洽性、提示词评测、注入防护，以及 Prompt Engineering 的实践方法。
+
+### 267. 提示词注入攻击如何防范？
+
+以 DeepSeek Harness 为例，了解外部内容过滤、工具调用审查与凭据隔离。
+
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnqciICMmOhB6C7qpJNYRFhh) · [查看图文解析](./prompt-injection-defense.md) · [B站视频](https://www.bilibili.com/video/BV1uZkvzzEGJ/)
+
+抖音视频：[观看本集视频](https://www.douyin.com/video/7712474537178221859)
+
+🔴 困难 | `Prompt / 安全防护` | → PaiCLI / PaiAgent
 
 ### 270. 如何写好 Prompt？分享下 Prompt 工程的实践经验？
 
@@ -1296,9 +1361,6 @@ B站视频：[观看本集视频](https://www.bilibili.com/video/BV1uopu6vEPg/)
 
 ### 259. 什么是系统提示词 System Prompt？它和用户提示词有什么区别？
 🟢 简单 | `Prompt / System Prompt` | → PaiCLI / PaiAgent
-
-### 267. 提示词注入攻击如何防范？
-🔴 困难 | `Prompt / 安全防护` | → PaiCLI / PaiAgent
 
 ## 09、Harness 与 Skills（42 题）
 
@@ -1994,7 +2056,7 @@ Agent 这一轮变化和以往不太一样。以前的技术迭代，学一门�
 
 Alan Kay 说过一句话，「预测未来最好的办法就是去创造它」。我觉得这话放在今天特别合适。与其等着被 Agent 浪潮推着走，不如自己先把原理搞透，把项目跑通，把面试里会被问到的每一个点都准备好。
 
-所以我们选择了最笨但最扎实的方式。307 道题，每道题录视频讲，每道题写图文解析，每道题映射到真实项目的真实代码。没有速成，没有捷径，就是一道一道地拆，一个知识点一个知识点地过。
+所以我们选择了最笨但最扎实的方式。261 道题，每道题录视频讲，每道题写图文解析，每道题映射到真实项目的真实代码。没有速成，没有捷径，就是一道一道地拆，一个知识点一个知识点地过。
 
 我始终相信一件事，技术的价值不在于它有多新，而在于你是否真正理解它、用过它、能把它讲清楚。这套题库要做的就是帮你到达这个状态。
 
