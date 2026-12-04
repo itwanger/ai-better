@@ -24,7 +24,7 @@ AI 正在成为我们生活中不可或缺的一部分，那为了让全天下�
 
 - **PaiCLI**，[对标 Claude Code 的 终端 Agent](https://javabetter.cn/zhishixingqiu/paicli.html)
 - **派聪明**，[基于 ES 混合搜索的 RAG 知识库](https://javabetter.cn/zhishixingqiu/paismart.html)
-- **PaiAgent/PaiFlow**，[LangGraph4j + Spring AI 的工作流编排平台](https://javabetter.cn/zhishixingqiu/paicli.html)
+- **PaiAgent/PaiFlow**，[LangGraph4j + Spring AI 的工作流编排平台](https://javabetter.cn/zhishixingqiu/paiflow.html)
 
 目前，这套题库会在多个地方同步更新，包括抖音、视频号、飞书、网站、GitHub、小红书、B 站等等。
 
