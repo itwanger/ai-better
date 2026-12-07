@@ -47,7 +47,47 @@ AI 正在成为我们生活中不可或缺的一部分，那为了让全天下�
 
 Google 搜【王二讲 Agent】也能看到我了。
 
-## 01、热点解读（预留 100 篇，已收录 35 篇）
+## 01、热点解读（预留 100 篇，已收录 39 篇）
+
+### HOT-039. Orca 如何在一个工作台里管理多个 Agent？
+
+<p class="agent-new-question"><span>NEW</span> 新增题目</p>
+
+在同一个项目里切换 Codex、Claude Code 和 DeepSeek Harness，查看各自的终端、任务和代码改动。
+
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnvjq5nrt57XfHUGIq5t8zwb) · [查看图文解析](./orca.md)
+
+抖音视频：[观看本集视频](https://www.douyin.com/video/7716501870054821158)
+
+### HOT-038. Qwen4-35B-A3B 在本地运行需要多少显存？
+
+<p class="agent-new-question"><span>NEW</span> 新增题目</p>
+
+从每个 Token 激活的参数量讲起，对照量化精度、显存占用和推理速度，了解本地部署的选择。
+
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcni3gjp9fCCqHnDOu29h6VFh) · [查看图文解析](./qwen4-35b-a3b.md)
+
+抖音视频：[观看本集视频](https://www.douyin.com/video/7715759387758890266)
+
+### HOT-037. MiniMax M4 如何处理长上下文和多模态任务？
+
+<p class="agent-new-question"><span>NEW</span> 新增题目</p>
+
+从模型操作浏览器和游戏的实测出发，结合技术报告看 MiniMax M4 如何管理 KV Cache、训练专家模型。
+
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnqpKt4xmxDdkQuDuplASIMe) · [查看图文解析](./minimax-m4.md)
+
+抖音视频：[观看本集视频](https://www.douyin.com/video/7715365366083456297)
+
+### HOT-036. Stickman Video Director 如何把脚本做成视频？
+
+<p class="agent-new-question"><span>NEW</span> 新增题目</p>
+
+在 DeepSeek Harness 中安装 Skill，选择画风和渲染引擎，看一段脚本怎样变成火柴人短片。
+
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcno8lRtVUjSIQhdbms7AWemf) · [查看图文解析](./stickman-video-director.md)
+
+抖音视频：[观看本集视频](https://www.douyin.com/video/7715020296218070281)
 
 ### HOT-035. Grok Build 的桌面端和终端版如何协作？
 
@@ -75,7 +115,7 @@ Google 搜【王二讲 Agent】也能看到我了。
 
 从角色设定、剧本和分镜一路看到剪辑，了解 Reveric 如何在创作过程中复用已有设定。
 
-完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnNLaaTau9Np0jQZehKq8iIb) · [查看图文解析](./reveric.md)
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnNLaaTau9Np0jQZehKq8iIb) · [查看图文解析](./reveric.md) · [B站视频](https://www.bilibili.com/video/BV1vKCuzGEVo/)
 
 抖音视频：[观看本集视频](https://www.douyin.com/video/7713934972385627435)
 
@@ -85,7 +125,7 @@ Google 搜【王二讲 Agent】也能看到我了。
 
 了解 FreeVideo 如何分配显存和内存，以及 Claude、Codex 如何调用本地视频引擎。
 
-完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnEvKIgXMPAsUHAawIwWo3Ec) · [查看图文解析](./freevideo.md)
+完整答案：[飞书详细答案](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb#doxcnEvKIgXMPAsUHAawIwWo3Ec) · [查看图文解析](./freevideo.md) · [B站视频](https://www.bilibili.com/video/BV1BRknz5EGi/)
 
 抖音视频：[观看本集视频](https://www.douyin.com/video/7712789262055296299)
 
@@ -2056,7 +2096,7 @@ Agent 这一轮变化和以往不太一样。以前的技术迭代，学一门�
 
 Alan Kay 说过一句话，「预测未来最好的办法就是去创造它」。我觉得这话放在今天特别合适。与其等着被 Agent 浪潮推着走，不如自己先把原理搞透，把项目跑通，把面试里会被问到的每一个点都准备好。
 
-所以我们选择了最笨但最扎实的方式。261 道题，每道题录视频讲，每道题写图文解析，每道题映射到真实项目的真实代码。没有速成，没有捷径，就是一道一道地拆，一个知识点一个知识点地过。
+所以我们选择了最笨但最扎实的方式。265 道题，每道题录视频讲，每道题写图文解析，每道题映射到真实项目的真实代码。没有速成，没有捷径，就是一道一道地拆，一个知识点一个知识点地过。
 
 我始终相信一件事，技术的价值不在于它有多新，而在于你是否真正理解它、用过它、能把它讲清楚。这套题库要做的就是帮你到达这个状态。
 

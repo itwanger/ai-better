@@ -5,7 +5,7 @@
 </p>
 
 <!-- AUTO-GENERATED:TITLE:START -->
-<h1 align="center">王二讲Agent：AI Agent 面试题 261 道（Agent八股+视频讲解）</h1>
+<h1 align="center">王二讲Agent：AI Agent 面试题 265 道（Agent八股+视频讲解）</h1>
 <!-- AUTO-GENERATED:TITLE:END -->
 
 <p align="center">
@@ -53,7 +53,7 @@ AI 正在成为我们生活中不可或缺的一部分，那为了让全天下�
 <!-- AUTO-GENERATED:STATS:START -->
 | 分类 | 题数 | 图文详解 | 视频讲解 |
 | --- | ---: | ---: | ---: |
-| 01 热点解读 | 35 | 35 | 33 |
+| 01 热点解读 | 39 | 39 | 37 |
 | 02 Agent 基础 | 38 | 38 | 38 |
 | 03 上下文与记忆 | 12 | 12 | 12 |
 | 04 LLM 基础与 API | 16 | 16 | 14 |
@@ -66,7 +66,7 @@ AI 正在成为我们生活中不可或缺的一部分，那为了让全天下�
 | 11 RAG知识库 | 43 | 2 | 1 |
 | 12 LangChain 与 Spring AI | 21 | 0 | 0 |
 | 13 Agent 产品演进 | 9 | 1 | 1 |
-| **合计** | **261** | **126** | **121** |
+| **合计** | **265** | **130** | **125** |
 <!-- AUTO-GENERATED:STATS:END -->
 
 难度分三级：🟢 基础、🟡 进阶、🔴 深入。推荐到 [javabetter.cn/ai/video](https://javabetter.cn/ai/video/) 在线阅读，有侧边栏目录、站内搜索和内嵌视频，体验比直接看 Markdown 好。想在手机上收藏，可以用同步更新的[飞书知识库](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb)。
@@ -77,12 +77,16 @@ AI 正在成为我们生活中不可或缺的一部分，那为了让全天下�
 
 <!-- AUTO-GENERATED:CATALOG:START -->
 <details>
-<summary><b>01 热点解读</b>（35 题，图文详解 35 篇）</summary>
+<summary><b>01 热点解读</b>（39 题，图文详解 39 篇）</summary>
 
+- HOT-039\. [Orca 如何在一个工作台里管理多个 Agent？](https://javabetter.cn/ai/video/orca.html) · [抖音](https://www.douyin.com/video/7716501870054821158)
+- HOT-038\. [Qwen4-35B-A3B 在本地运行需要多少显存？](https://javabetter.cn/ai/video/qwen4-35b-a3b.html) · [抖音](https://www.douyin.com/video/7715759387758890266)
+- HOT-037\. [MiniMax M4 如何处理长上下文和多模态任务？](https://javabetter.cn/ai/video/minimax-m4.html) · [抖音](https://www.douyin.com/video/7715365366083456297)
+- HOT-036\. [Stickman Video Director 如何把脚本做成视频？](https://javabetter.cn/ai/video/stickman-video-director.html) · [抖音](https://www.douyin.com/video/7715020296218070281)
 - HOT-035\. [Grok Build 的桌面端和终端版如何协作？](./video/grok-build.md) · [抖音](https://www.douyin.com/video/7714647613995355446)
 - HOT-034\. [Modern Web Guidance 如何帮 Gemini 改进前端？](./video/modern-web-guidance-gemini-skill.md) · [抖音](https://www.douyin.com/video/7714264591307459883)
-- HOT-033\. [Reveric 怎样把小说改编成短剧？](./video/reveric.md) · [抖音](https://www.douyin.com/video/7713934972385627435)
-- HOT-032\. [FreeVideo 如何用 8 GB 显存运行 MiniMax H3？](./video/freevideo.md) · [抖音](https://www.douyin.com/video/7712789262055296299)
+- HOT-033\. [Reveric 怎样把小说改编成短剧？](./video/reveric.md) · [抖音](https://www.douyin.com/video/7713934972385627435) · [B站](https://www.bilibili.com/video/BV1vKCuzGEVo/)
+- HOT-032\. [FreeVideo 如何用 8 GB 显存运行 MiniMax H3？](./video/freevideo.md) · [抖音](https://www.douyin.com/video/7712789262055296299) · [B站](https://www.bilibili.com/video/BV1BRknz5EGi/)
 - HOT-031\. [magpie 如何为多个 Agent 管理模型路由？](./video/magpie.md) · [抖音](https://www.douyin.com/video/7712047424080006426) · [B站](https://www.bilibili.com/video/BV1HL1ezFEq7/)
 - HOT-030\. [GLM-5.4 的视觉能力在 ZCode 里怎么用？](./video/glm-5-4.md) · [抖音](https://www.douyin.com/video/7711348161897336073) · [B站](https://www.bilibili.com/video/BV1zP1xzvEXB/)
 - HOT-029\. [Gemini 4 Neon 如何用动画讲清楚黎曼猜想？](./video/gemini-4-neon-riemann-hypothesis.md) · [抖音](https://www.douyin.com/video/7710966151303466274) · [B站](https://www.bilibili.com/video/BV1Hk1jzmEnR/)
