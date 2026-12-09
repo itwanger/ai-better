@@ -460,6 +460,48 @@
       "speakers": "*",
       "status": "confirmed",
       "note": "2026-11-13 DSH Go，用户明确指定 Android 以后统一读作安卓。只改 ttsText，原稿和字幕保留 Android；适用于后续视频。新音频仍需核对。"
+    },
+    {
+      "id": "dot-json-file",
+      "match": "(?<=[A-Za-z0-9_])\\.json(?![A-Za-z0-9_])",
+      "replace": " 点 json",
+      "speakers": "*",
+      "status": "confirmed",
+      "note": "2026-12-08 统一规范：.json 文件后缀在 ttsText 写为“点 json”，并配合 ssmlRules 注入 CMU 音素 JH EY1 S AH0 N（2026-11-23 glm-5-4 beat 11 settings.json 用户实听认可）。"
+    }
+  ],
+  "ssmlRules": [
+    {
+      "id": "json-extension-cmu",
+      "match": "(?i)(?:(?<=点\\s)|(?<=\\.))json(?![A-Za-z0-9_])",
+      "replace": "<phoneme alphabet=\"cmu\" ph=\"JH EY1 S AH0 N\">json</phoneme>",
+      "speakers": "*",
+      "status": "confirmed",
+      "note": "2026-11-23 glm-5-4 beat 11（settings.json）用户实听认可 .json 读 /ˈdʒeɪsən/，不再拼读成 J-S-O-N；2026-12-08 纳入全 Skill 共享 SSML 规则。"
+    },
+    {
+      "id": "protocol-xieyi-ssml",
+      "match": "协议",
+      "replace": "<phoneme alphabet=\"py\" ph=\"xie2 yi4\">协议</phoneme>",
+      "speakers": "*",
+      "status": "confirmed",
+      "note": "2026-11-12 openai-vs-anthropic-protocol 用户指定“协议”读 xie2 yi4；2026-12-08 纳入全 Skill 共享 SSML 规则。"
+    },
+    {
+      "id": "jishu-odd-number-ssml",
+      "match": "奇数",
+      "replace": "<phoneme alphabet=\"py\" ph=\"ji1\">奇</phoneme>数",
+      "speakers": "*",
+      "status": "confirmed",
+      "note": "2026-11-15 deepseek-app-api beat 28 用户实听认可“奇数”读 ji1 shu4；2026-12-08 纳入全 Skill 共享 SSML 规则。"
+    },
+    {
+      "id": "changcheng-long-horizon-ssml",
+      "match": "长程",
+      "replace": "<phoneme alphabet=\"py\" ph=\"chang2\">长</phoneme>程",
+      "speakers": "*",
+      "status": "confirmed",
+      "note": "2026-10-22 agent-todo-list beat 3 用户实听认可“长程”读 chang2 cheng2；2026-12-08 纳入全 Skill 共享 SSML 规则。"
     }
   ],
   "watch": [
