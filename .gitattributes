@@ -1,3 +1,4 @@
 script/claude-riemann-hypothesis/output/claude-riemann-hypothesis.mp4 filter=lfs diff=lfs merge=lfs -text
 script/gemini-4-neon-riemann-hypothesis/output/riemann-hypothesis-astra-3d.mp4 filter=lfs diff=lfs merge=lfs -text
 script/modern-web-guidance-gemini-skill/output/modern-web-guidance-gemini-skill.mp4 filter=lfs diff=lfs merge=lfs -text
+script/gpt-6-3-astra/output/gpt-6-3-astra.mp4 filter=lfs diff=lfs merge=lfs -text
