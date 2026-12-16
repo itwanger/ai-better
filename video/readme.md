@@ -1402,7 +1402,7 @@ B站视频：[观看本集视频](https://www.bilibili.com/video/BV1uopu6vEPg/)
 ### 259. 什么是系统提示词 System Prompt？它和用户提示词有什么区别？
 🟢 简单 | `Prompt / System Prompt` | → PaiCLI / PaiAgent
 
-## 09、Harness 与 Skills（42 题）
+## 09、Harness 与 Skills（20 题）
 
 聚焦模型之外保障 Agent 稳定运行的工程系统，包括循环、Skills、评测、安全、权限、可观测性、成本、容错和发布。
 
@@ -1516,7 +1516,7 @@ vLLM（PagedAttention，显存利用率高，适合高并发在线服务）、TG
 ### 106. 如果一个GPU集群的LLM处理能力为1000tokenss，那1000个用户同时并发访问，响应给每个用户的性能只有1 tokens吗？怎么分析性能瓶颈
 🟡 中等 | `后端 / 场景题 / 大模型` | → PaiCLI / PaiAgent
 
-## 10、MCP 与工具调用（26 题）
+## 10、MCP 与工具调用（16 题）
 
 聚焦 Function Calling、Tool Calling、MCP、A2A、ACP、工具 Schema、权限与协议适配。
 
@@ -1595,7 +1595,7 @@ SSE 是单向的（服务端→客户端），适合模型流式输出。WebSock
 
 🔴 深入 | `→ PaiCLI`
 
-## 11、RAG知识库（43 题）
+## 11、RAG知识库（35 题）
 
 聚焦文档解析、分块、向量检索、混合搜索、Rerank、Agentic RAG、权限隔离与生产优化。
 
@@ -1763,7 +1763,7 @@ Word2Vec（静态词向量，不考虑上下文）、BERT 类（双向编码，�
 <p class="agent-duplicate-question"><span>REVIEW</span> 疑似重复 · 待确认：与「Agent 的 RAG 遇到 PDF 怎么办？」内容重合</p>
 🟡 中等 | `RAG / 文档处理` | → 派聪明
 
-## 12、LangChain 与 Spring AI（21 题）
+## 12、LangChain 与 Spring AI（16 题）
 
 聚焦 LangChain、LangGraph、LlamaIndex、Spring AI 的编排、记忆、检索、工具与结构化输出能力。
 
@@ -1815,7 +1815,7 @@ Word2Vec（静态词向量，不考虑上下文）、BERT 类（双向编码，�
 ### 316. 如何处理 LangChain 应用中的错误和异常？
 🟡 中等 | `LangChain / 异常处理` | → PaiAgent 框架选型对比
 
-## 13、Agent 产品演进（9 题）
+## 13、Agent 产品演进（2 题）
 
 从 AutoGPT 到 Manus、OpenManus，再到 OpenClaw，这些产品和框架本身已经不是热点，但每一个都代表 Agent 发展的一个阶段。这一类题不考「它是什么」，考的是它当时解决了什么问题、为什么后来被替代、留下了哪些至今还在用的设计。一条主线可以贯穿全部，产品能力的演进就是观察空间和动作空间的演进。拿 OpenClaw 当 Harness 案例的设计题仍然放在「03、Harness 与 Skills」。
 
@@ -1843,7 +1843,7 @@ Agent 这一轮变化和以往不太一样。以前的技术迭代，学一门�
 
 Alan Kay 说过一句话，「预测未来最好的办法就是去创造它」。我觉得这话放在今天特别合适。与其等着被 Agent 浪潮推着走，不如自己先把原理搞透，把项目跑通，把面试里会被问到的每一个点都准备好。
 
-所以我们选择了最笨但最扎实的方式。265 道题，每道题录视频讲，每道题写图文解析，每道题映射到真实项目的真实代码。没有速成，没有捷径，就是一道一道地拆，一个知识点一个知识点地过。
+所以我们选择了最笨但最扎实的方式。213 道题，每道题录视频讲，每道题写图文解析，每道题映射到真实项目的真实代码。没有速成，没有捷径，就是一道一道地拆，一个知识点一个知识点地过。
 
 我始终相信一件事，技术的价值不在于它有多新，而在于你是否真正理解它、用过它、能把它讲清楚。这套题库要做的就是帮你到达这个状态。
 

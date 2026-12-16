@@ -5,7 +5,7 @@
 </p>
 
 <!-- AUTO-GENERATED:TITLE:START -->
-<h1 align="center">王二讲Agent：AI Agent 面试题 265 道（Agent八股+视频讲解）</h1>
+<h1 align="center">王二讲Agent：AI Agent 面试题 213 道（Agent八股+视频讲解）</h1>
 <!-- AUTO-GENERATED:TITLE:END -->
 
 <p align="center">
@@ -61,12 +61,12 @@ AI 正在成为我们生活中不可或缺的一部分，那为了让全天下�
 | 06 Claude Code与Codex | 6 | 6 | 6 |
 | 07 DeepSeek专题 | 5 | 5 | 5 |
 | 08 Prompt 工程 | 4 | 3 | 3 |
-| 09 Harness 与 Skills | 42 | 4 | 4 |
-| 10 MCP 与工具调用 | 26 | 0 | 0 |
-| 11 RAG知识库 | 43 | 2 | 1 |
-| 12 LangChain 与 Spring AI | 21 | 0 | 0 |
-| 13 Agent 产品演进 | 9 | 1 | 1 |
-| **合计** | **265** | **130** | **125** |
+| 09 Harness 与 Skills | 20 | 4 | 4 |
+| 10 MCP 与工具调用 | 16 | 0 | 0 |
+| 11 RAG知识库 | 35 | 2 | 1 |
+| 12 LangChain 与 Spring AI | 16 | 0 | 0 |
+| 13 Agent 产品演进 | 2 | 1 | 1 |
+| **合计** | **213** | **130** | **125** |
 <!-- AUTO-GENERATED:STATS:END -->
 
 难度分三级：🟢 基础、🟡 进阶、🔴 深入。推荐到 [javabetter.cn/ai/video](https://javabetter.cn/ai/video/) 在线阅读，有侧边栏目录、站内搜索和内嵌视频，体验比直接看 Markdown 好。想在手机上收藏，可以用同步更新的[飞书知识库](https://my.feishu.cn/wiki/AcJywdpZ9ioWSOkNTnVcuQ7enMb)。
@@ -249,55 +249,33 @@ AI 正在成为我们生活中不可或缺的一部分，那为了让全天下�
 </details>
 
 <details>
-<summary><b>09 Harness 与 Skills</b>（42 题，图文详解 4 篇）</summary>
+<summary><b>09 Harness 与 Skills</b>（20 题，图文详解 4 篇）</summary>
 
 - 🟡 92\. [Agent 系统怎么做容错？单点故障怎么处理？](https://javabetter.cn/ai/video/deepseek-outage-agent-fallback.html) · [抖音](https://www.douyin.com/video/7697192412568980763) · [B站](https://www.bilibili.com/video/BV1toxj6bEpR/)
 - 67\. [什么是 Loop Engineering？](https://javabetter.cn/ai/video/what-is-loop-engineering.html) · [抖音](https://www.douyin.com/video/7662238546815634729) · [B站](https://www.bilibili.com/video/BV1q5NQ6pEPg/)
 - 66\. [什么是 Harness Engineering？](https://javabetter.cn/ai/video/what-is-harness-engineering.html) · [抖音](https://www.douyin.com/video/7661856429820661007) · [B站](https://www.bilibili.com/video/BV185NC6nEho/)
 - 68\. [Agent 挂了几十个 Skill，怎么保证命中率？](https://javabetter.cn/ai/video/agent-skill-hit-rate.html) · [抖音](https://www.douyin.com/video/7654468095473356070) · [B站](https://www.bilibili.com/video/BV1Lfjy6bEKY/)
-- 🔴 69\. Skill 正文是怎么进入上下文的？
-- 🟡 70\. 一份可用的 Skill 应该包含哪几部分？
-- 🔴 71\. 工具的风险等级怎么按参数动态判断？
-- 🟡 72\. 需要人工确认但用户不在线，Agent 该怎么办？
-- 🔴 73\. Pass@k 和 Pass^k 有什么区别？
 - 🟡 74\. LLM-as-a-Judge 有什么已知偏差？
-- 🔴 75\. Agent 的失败轨迹怎么做归因？
-- 🔴 76\. 评估分差 3 个点，能据此切换模型吗？
-- 🟡 77\. 多轮工具调用，怎么判断该继续调用还是该停？
 - 🟡 78\. Token 预算管理怎么做？
 - 🟡 79\. 大模型部署有哪些主流方案？vLLM、TGI、llama.cpp 怎么选？
 - 🟡 80\. 有没有用过大模型网关框架？网关层解决了什么问题？
-- 🟡 81\. Agent 系统从 demo 到生产级落地要走哪些流程？
-- 🔴 82\. Agent 的执行效果怎么评估？
 - 🟡 83\. 大模型能力评测指标有哪些？
 - 🟡 84\. Agent 响应太慢怎么优化？
-- 🔴 85\. Agent 系统有哪些安全风险？怎么防范？
-- 🟡 86\. Skill 预置知识包机制是什么？怎么设计的？
-- 🔴 87\. 多工具调度引擎怎么设计？工具之间有依赖怎么处理？
-- 🟡 88\. Agent 流式输出怎么设计？怎么提升用户体验？
 - 🟡 89\. Agent 系统的可观测性怎么做？需要监控哪些指标？
 - 🟡 90\. Agent 灰度发布怎么做？
-- 🟡 91\. Agent 系统的成本怎么控制？
 - 🟡 93\. 数据标注在 Agent 项目中有多重要？怎么做？
 - 🟡 94\. Agent 项目如何处理合规与用户隐私？
 - 🔴 95\. 你在 Agent 项目中遇到的最大技术挑战是什么？
-- 🟢 96\. 什么是护栏技术？
-- 🟡 97\. OpenClaw 的核心组件有哪些？请描述它们之间的关系
-- 🟢 98\. 如果一个 Agent 系统要同时接入 Web、飞书、钉钉等渠道，你会怎么设计渠道抽象层？OpenClaw 的 Channel Plugin 接口是怎么设计的？
-- 🟡 99\. 如何设计和管理 AI Agent 的 Skills 体系？在实际项目中有哪些挑战？
-- 🟡 100\. 同一个系统里可能有多个 Agent，不同渠道用户群组的消息需要路由到不同的 Agent。你会怎么设计这个路由？OpenClaw 的路由匹配优先级是怎样的？
-- 🟡 101\. 同一个工具（比如「执行命令」）在不同场景下应该有不同的权限。你会怎么设计工具的权限控制？OpenClaw 的工具策略管道是怎么分层的？
-- 🟡 102\. Agent 系统中 Hook 中间件模式有什么用？能举几个典型场景吗？OpenClaw 的 Hook 系统是怎么设计的？
-- 🟡 103\. 父 Agent spawn 子 Agent 时，有哪些边界问题需要考虑？OpenClaw 做了哪些限制和保护？
-- 🟡 104\. OpenClaw 采用插件架构，第三方可以注册新渠道、工具、Hook。设计一个插件系统需要考虑哪些关键问题？OpenClaw 的插件 API 长什么样？
-- 🟡 105\. OpenClaw 的 Gateway 对 Agent 请求做了幂等性处理。为什么 Agent 系统特别需要幂等性？工具已经产生副作用时怎么办？
+- 98\. 如果一个 Agent 系统要同时接入 Web、飞书、钉钉等渠道，你会怎么设计？
+- 100\. 同一个系统里可能有多个 Agent，不同渠道用户群组的消息需要路由到不同的 Agent。你会怎么设计这个路由？
+- 102\. Agent 系统中 Hook 中间件模式有什么用？能举几个典型场景吗？
+- 🟡 105\. Gateway 对 Agent 请求做了幂等性处理。为什么 Agent 系统特别需要幂等性？工具已经产生副作用时怎么办？
 - 🟡 106\. 如果一个GPU集群的LLM处理能力为1000tokenss，那1000个用户同时并发访问，响应给每个用户的性能只有1 tokens吗？怎么分析性能瓶颈
-- 🟢 107\. 什么是 AI 编程中的自动修复循环（Auto-fix Loop）？它的工作流程和退出策略怎么设计？
 
 </details>
 
 <details>
-<summary><b>10 MCP 与工具调用</b>（26 题，图文详解 0 篇）</summary>
+<summary><b>10 MCP 与工具调用</b>（16 题，图文详解 0 篇）</summary>
 
 - 🟡 271\. Function Calling 底层是怎么实现的？
 - 🟡 272\. LLM 是如何学会调用外部工具的？Function Call 能力怎么训练？
@@ -306,34 +284,23 @@ AI 正在成为我们生活中不可或缺的一部分，那为了让全天下�
 - 🟡 275\. MCP 和 Function Calling 有什么区别？
 - 🟡 276\. Function Calling、Skill、MCP 三者有什么区别？
 - 🟡 277\. MCP Server 的 stdio 和 HTTP 模式分别怎么用？
-- 🟡 278\. 为什么有些推理模型不支持 MCP？
 - 🟡 279\. 什么是 A2A 协议？和 MCP 有什么区别？
 - 🟡 280\. WebSocket 和 SSE 通信有什么区别？在 AI 场景中各自怎么用？
 - 🟡 281\. 工具描述（Tool Description）怎么写才能让模型准确调用？
-- 🟡 282\. 敏感工具的安全控制怎么做？
 - 🟡 283\. 模型编造不存在的工具调用（工具幻觉）怎么防？
-- 🟢 284\. 在 Spring AI 框架中如何集成 MCP？
-- 🟢 285\. MCP 协议安全性设计包含哪些层面？
-- 🟢 286\. 如何将已有的应用转换成 MCP 服务？
 - 🟡 287\. 什么是 A2A 协议，它的核心架构及主要组件有哪些？
 - 🟡 288\. A2A 协议有哪五大设计原则？
 - 🟢 289\. MCP 和 Skills 有什么区别？分别适用于什么场景？
-- 🟡 290\. 不同的 LLM Provider 对 Tool Schema 的支持不完全一致，你会怎么处理这种差异？OpenClaw 是怎么做 Schema 适配的？
 - 🟢 291\. 什么是 ACP 协议？它有哪两个不同的含义？
-- 🟢 292\. Agent 的工具分哪几类？
-- 🟡 293\. 一项能力该做成专用工具、通用执行器还是 Skill？
-- 🔴 294\. 什么是工具参数的静默转换？
 - 🔴 295\. Agent 有上百个工具时怎么办？
-- 🟡 296\. 多个 MCP 服务器有功能重叠的工具，怎么选？
 
 </details>
 
 <details>
-<summary><b>11 RAG知识库</b>（43 题，图文详解 2 篇）</summary>
+<summary><b>11 RAG知识库</b>（35 题，图文详解 2 篇）</summary>
 
 - 108\. [Agent 的 RAG 遇到 PDF 怎么办？](https://javabetter.cn/ai/video/agent-rag-pdf.html) · [抖音](https://www.douyin.com/video/7657063729804152074) · [B站](https://www.bilibili.com/video/BV1FSKZ62ETR/)
 - 🔴 109\. RAPTOR 和 GraphRAG 分别擅长什么查询？
-- 🟡 110\. 什么是知识库的文件系统范式？
 - 🟡 111\. 什么是上下文感知检索（Contextual Retrieval）？
 - 🟢 112\. 为什么需要 RAG？直接把文档塞给大模型不行吗？
 - 🟢 113\. RAG 和微调怎么选？各自适合什么场景？
@@ -357,31 +324,23 @@ AI 正在成为我们生活中不可或缺的一部分，那为了让全天下�
 - 🟡 131\. 多租户场景下 RAG 的权限隔离怎么做？
 - 🟡 132\. 在 RAG 应用中为了优化检索精度，其中的数据清洗和预处理怎么做？
 - 🟢 133\. 什么自查询？为什么在 RAG 中需要自查询？
-- 🟢 134\. 什么提示压缩？为什么在 RAG 中需要提示压缩？
-- 🟡 135\. 在 RAG 中，索引流程中的文档解析你们怎么做的？
 - 🟡 136\. 向量数据库中的 HNSW、LSH、PQ 分别是什么意思？
 - 🟡 137\. 向量数据库中的 ANN 是什么？为什么需要用它？
 - 🟡 138\. 向量数据库中，常见的向量搜索方法：余弦相似度、欧几里得距离和曼哈顿距离分别是什么？有什么区别？
 - 🟡 139\. 什么是 Advanced RAG？
 - 🟡 140\. 什么是 Modular RAG？
 - 🟡 141\. 什么是上下文查询增强？它有什么作用？如何基于 Spring AI 实现上下文查询增强来处理无关问题？
-- 🟡 142\. 什么是 Spring AI 提出的模块化 RAG 架构？预检索、检索和后检索阶段各自负责什么？
 - 🟡 143\. 你有多个知识库，做 RAG 的时候，怎么保证查询效率和准确性兼容，并尽可能减少幻觉？
 - 🟡 144\. 如何构建和使用向量索引？HNSW 和 IVF 有什么区别？
-- 🟡 145\. RAG 检索时相似度阈值如何设置？设置不当有什么影响？
-- 🟡 146\. RAG 系统如何利用元数据过滤提升检索精度？
-- 🟡 147\. 如何处理 RAG 检索不到相关文档的情况？
 - 🟡 148\. RAG 系统如何标注信息来源和提供引用？
-- 🔴 149\. RAG 系统在生产环境中如何优化性能和降低成本？
 - 🟡 150\. RAG 系统如何处理 PDF、Word、Markdown 等不同格式文档？
 
 </details>
 
 <details>
-<summary><b>12 LangChain 与 Spring AI</b>（21 题，图文详解 0 篇）</summary>
+<summary><b>12 LangChain 与 Spring AI</b>（16 题，图文详解 0 篇）</summary>
 
 - 🟢 297\. 什么是 LangGraph ？
-- 🟢 298\. LangGraph 编排的原理是什么？
 - 🟢 299\. ​LangChain 和 LangGraph 有什么区别？
 - 🔴 300\. LlamaIndex 如何与 LangChain 结合？
 - 🟢 301\. 什么是 Spring AI 框架？它有哪些核心特性？
@@ -393,29 +352,18 @@ AI 正在成为我们生活中不可或缺的一部分，那为了让全天下�
 - 🟡 307\. 在 LangChain 中如何实现流式输出？
 - 🟡 308\. 如何在 LangChain 中自定义 Tool 工具？
 - 🟡 309\. LangChain 和 LlamaIndex 有什么区别？各自适合什么场景？
-- 🟢 310\. LangChain 中的 DocumentLoader 有哪些类型？如何选择？
-- 🟢 311\. LangChain 的 OutputParser 有什么作用？有哪些常见类型？
 - 🟡 312\. LangChain 中的 Callback 回调机制是什么？有什么用？
-- 🟡 313\. LangChain 中的 LCEL 表达式语言是什么？有什么优势？
 - 🟡 314\. LangChain 中如何实现条件分支和动态路由？
 - 🟡 315\. LangChain 中的 Retriever 检索器有哪些类型？各有什么特点？
 - 🟡 316\. 如何处理 LangChain 应用中的错误和异常？
-- 🔴 317\. 如何保证 LangChain 应用的输出质量和一致性？
 
 </details>
 
 <details>
-<summary><b>13 Agent 产品演进</b>（9 题，图文详解 1 篇）</summary>
+<summary><b>13 Agent 产品演进</b>（2 题，图文详解 1 篇）</summary>
 
 - 🟢 351\. [什么是 Manus？说说你对它的了解](https://javabetter.cn/ai/video/what-is-manus.html) · [抖音](https://www.douyin.com/video/7686062250951445801) · [B站](https://www.bilibili.com/video/BV1niaZ62E6w/)
-- 🔴 350\. AutoGPT 如何实现自主决策？
-- 🔴 352\. 什么是 OpenManus？它的实现原理是什么？
-- 🟢 353\. 最近 OpenClaw 这么火，你知道它的原理吗？
-- 🟢 354\. 市面上有哪些主流的 LLM Agent 框架？各自的特点是什么？
 - 🟢 355\. 什么是 Google ADK？
-- 🟡 356\. 用感知、行动、策略三个维度分析一个 AI 产品
-- 🟡 357\. 为什么说 Coding 是通用 Agent 的核心能力？
-- 🟢 358\. OpenClaw 是什么？它要解决什么问题？它的核心能力有哪些？
 
 </details>
 <!-- AUTO-GENERATED:CATALOG:END -->
